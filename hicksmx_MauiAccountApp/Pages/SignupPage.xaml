@@ -1,0 +1,29 @@
+<?xml version="1.0" encoding="utf-8" ?>
+<ContentPage xmlns="http://schemas.microsoft.com/dotnet/2021/maui"
+             xmlns:x="http://schemas.microsoft.com/winfx/2009/xaml"
+             x:Class="hicksmx_MauiAccountApp.Pages.SignupPage"
+             Title="Sign Up">
+
+    <ScrollView>
+        <VerticalStackLayout Padding="20" Spacing="15">
+            <Label Text="Create an account" FontSize="24" HorizontalOptions="Center" />
+
+            <Entry x:Name="UsernameEntry" Placeholder="Username" TextChanged="OnEntryTextChanged" />
+            <Label x:Name="UsernameErrorLabel" TextColor="Red" FontSize="Small" IsVisible="False" />
+
+            <Entry x:Name="EmailEntry" Placeholder="Email" Keyboard="Email" TextChanged="OnEntryTextChanged" />
+            <Label x:Name="EmailErrorLabel" TextColor="Red" FontSize="Small" IsVisible="False" />
+
+            <Entry x:Name="PasswordEntry" Placeholder="Password" IsPassword="True" TextChanged="OnEntryTextChanged" />
+            <Label x:Name="PasswordErrorLabel" TextColor="Red" FontSize="Small" IsVisible="False" />
+
+            <Entry x:Name="ConfirmPasswordEntry" Placeholder="Confirm Password" IsPassword="True" TextChanged="OnEntryTextChanged" />
+            <Label x:Name="ConfirmPasswordErrorLabel" TextColor="Red" FontSize="Small" IsVisible="False" />
+
+            <Label x:Name="ErrorLabel" TextColor="Red" IsVisible="False" />
+
+            <Button Text="Sign Up" Clicked="OnSignUpClicked" />
+        </VerticalStackLayout>
+    </ScrollView>
+
+</ContentPage>
